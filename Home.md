@@ -1,1 +1,1 @@
-Welcome to the acebook-byte-3 wiki!
+Team Splendaberg wiki page for the Acebook engineering project (Weeks 8-9)
