@@ -5,6 +5,7 @@ https://devcenter.heroku.com/articles/getting-started-with-rails5
 
 
 # Whilst Working on Existing Project 
+Checkout full documentation here: https://devcenter.heroku.com/articles/git
 
 ## Connecting to Heroku App Set Up by Someone Else
 Run the following commands in your Terminal.
