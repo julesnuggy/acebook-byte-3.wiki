@@ -23,3 +23,18 @@
 |    |Create staging environment (Mob)|    |
 |    |Create project Wiki (JN)|    |
 |    |Review learning objectives & assessment criteria (all)|    |
+
+
+# Day 4
+
+|Done|To Do|Blockers|
+|----|-----|--------|
+|Registration|Add confirmation message for post deletio|None!|
+|Log In / Out|Review learning objectives & assessment criteria (all)|:-)|
+|Delete Posts|Code Review & sort branches|    |
+|Delete Comments|Fix "partial file" for comment|    |
+|Edit posts|Install and set up Code Climate|    |
+|Edit comments|Create staging environment (Mob)|    |
+|Created foreign keys|Make use of foreign keys!|    |
+|Create project Wiki|Create Staging Environment|    |
+|Continuous Integration & QA tools|Write Wiki articles for staging env and code climate|    |
