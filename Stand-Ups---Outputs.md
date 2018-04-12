@@ -13,7 +13,7 @@
 
 # Day 3
 
-|Done|To Do|Blockers|
+|Done Y'day|To Do|Blockers|
 |----|-----|--------|
 |Registration|Link Users table to others --> foreign keys (Mob)|None!|
 |Log In / Out|Continuous Integration & QA tools (JN/TB)|:-)|
@@ -27,14 +27,14 @@
 
 # Day 4
 
-|Done|To Do|Blockers|
+|Done Y'day|To Do|Blockers|
 |----|-----|--------|
-|Registration|Add confirmation message for post deletio|None!|
-|Log In / Out|Review learning objectives & assessment criteria (all)|:-)|
-|Delete Posts|Code Review & sort branches|    |
-|Delete Comments|Fix "partial file" for comment|    |
-|Edit posts|Install and set up Code Climate|    |
-|Edit comments|Create staging environment (Mob)|    |
-|Created foreign keys|Make use of foreign keys!|    |
-|Create project Wiki|Create Staging Environment|    |
-|Continuous Integration & QA tools|Write Wiki articles for staging env and code climate|    |
+|Edit posts|Add confirmation message for post deletion|None!|
+|Edit comments|Review learning objectives & assessment criteria (all)|:-)|
+|Created foreign keys|Code Review & sort branches|    |
+|Creates project Wiki|Fix "partial file" for comment|    |
+|Installed RuboCop|Install and set up Code Climate|    |
+|Installed SimpleCov|Create staging environment (Mob)|    |
+|Set up Travis|Make use of foreign keys!|    |
+|  |Create Staging Environment|    |
+|  |Write Wiki articles for staging env and code climate|    |
