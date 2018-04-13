@@ -1,17 +1,18 @@
-# Day 1
+# WEEK 1
+## Monday
 * Understand project
 * Decide MVP
 * Read up / practice Rails
 * Set up project & team environments
 * CB and AD off ill
 
-# Day 2
+## Tuesday
 * Continue working through MVP To Do list
 * JN and TB focus on Likes
 * CB focus on Comments
 * AD off ill
 
-# Day 3
+## Wednesday
 
 |Done Y'day|To Do|Blockers|
 |----|-----|--------|
@@ -25,7 +26,7 @@
 |    |Review learning objectives & assessment criteria (all)|    |
 
 
-# Day 4
+## Thursday
 
 |Done Y'day|To Do|Blockers|
 |----|-----|--------|
@@ -38,3 +39,16 @@
 |Set up Travis|Make use of foreign keys!|    |
 |  |Create Staging Environment|    |
 |  |Write Wiki articles for staging env and code climate|    |
+
+## Friday
+
+|Done Y'day|To Do|Blockers|
+|----|-----|--------|
+| Likes linked to User | Update tests and TDD more! | None |
+| Staging Environment set up | Refactor Likes code & make it work in Staging| :-) |
+| Continuous Deployment set up | Link Users to Posts | |
+| CodeClimate set up | Link Users to Comments | |
+| Fixed files & debugging | Link Likes to Comments | |
+| Wiki for Heroku Staging Env | Add timestamps to posts | |
+| **MVP Complete!!!** | Require user to log in to use app | |
+|                     | Add Username column to Users table | |
