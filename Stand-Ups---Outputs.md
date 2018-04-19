@@ -57,8 +57,36 @@
 ## Monday
 |Done Y'day|To Do|Blockers|
 |----|-----|--------|
-|Added username and name to Users table|||
-||||
-||||
-||||
-||||
+|Added username and name to Users table|Show timestamps in Posts||
+|Added user email to posts|Show timestamps in Comments||
+|Posts display newest first|Like Comments||
+|                          |Change email to username in Posts||
+|                          |Add username to Comments||
+|                          |Require log-in (inc. redirecting)||
+|                          |Expect new specifications from Ed||
+
+## Tuesday
+
+|Done Y'day|To Do|Blockers|
+|----|-----|--------|
+|Created Comments_Likes - can like Comments|Re-do Comment Liking to use Likes model (refactor card x2)||
+|Added timestamps|Create Chat function||
+|Usernames appear in Posts and Comments|Make code DRY (as per refactor card)||
+|Require log-in to do anything|||
+
+## Wednesday
+
+|Done Y'day|To Do|Blockers|
+|----|-----|--------|
+|Huge refactor of Likes model for Posts and Comments|CSS for Posts Index page||
+|Initial Chat function working (spiked)|Create profile page showing all users' Posts||
+|DRY'd up stuff|TDD the Chat function||
+
+## Thursday
+
+|Done Y'day|To Do|Blockers|
+|----|-----|--------|
+|Basic CSS for Posts Index page (needs refining)|More CSS||
+|Basic Profile displaying Users' own Posts|Add profile pic to account|Paperclip quirks|
+||Update tests!||
+||JS - no refresh Likes update|CoffeeScript - how does it work?|
