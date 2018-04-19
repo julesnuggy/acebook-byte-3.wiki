@@ -52,3 +52,13 @@
 | Wiki for Heroku Staging Env | Add timestamps to posts | |
 | **MVP Complete!!!** | Require user to log in to use app | |
 |                     | Add Username column to Users table | |
+
+# Week 2
+## Monday
+|Done Y'day|To Do|Blockers|
+|----|-----|--------|
+|Added username and name to Users table|||
+||||
+||||
+||||
+||||
